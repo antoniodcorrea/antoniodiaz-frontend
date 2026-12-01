@@ -49,10 +49,10 @@ deploy_production:
   only:
     - master
   script:
-    - ssh ${SERVER_USER}@${SERVER_ADDRESS} "
+    - ssh -A ${SERVER_USER}@${SERVER_ADDRESS} "
       cd ${SERVER_PROJECT_PATH}/${SERVER_SOURCE_CODE_FOLDER}
       && git checkout master
-      && git pull origin master
+      && GIT_SSH_COMMAND='ssh -o StrictHostKeyChecking=accept-new' git pull ssh://git@ssh.github.com:443/${GITHUB_ACCOUNT}/${GITHUB_PROJECT}.git master
       && mkdir -p ${SERVER_PROJECT_PATH}/mysql ${SERVER_PROJECT_PATH}/media
       && export JWT_SECRET=${JWT_SECRET}
       && export NPM_TOKEN=${NPM_TOKEN}
