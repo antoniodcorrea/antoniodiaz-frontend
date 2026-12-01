@@ -107,9 +107,9 @@
   },
   "dependencies": {
     "@ant-design/react-slick": "^1.0.2",
-    "@antoniodcorrea/components": "^2.0.23",
-    "@antoniodcorrea/utils": "^1.0.287",
-    "@antoniodcorrea/utils-backend": "^1.0.277",
+    "@antoniodcorrea/components": "^2.0.24",
+    "@antoniodcorrea/utils": "^1.0.288",
+    "@antoniodcorrea/utils-backend": "^1.0.278",
     "@antoniodcorrea/utils-frontend": "^0.0.6",
     "@redux-devtools/extension": "^3.3.0",
     "@types/react-slick": "^0.23.13",
